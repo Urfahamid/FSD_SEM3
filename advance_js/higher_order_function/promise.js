@@ -7,5 +7,11 @@ const promise1 = new Promise((resolve, reject) => {
     }       
 });
 
-promise1.then(results=>)
+promise1
+    .then(results => {
+        console.log(results);
+    })
+    .catch(error => {
+        console.log(error);
+    });
 
