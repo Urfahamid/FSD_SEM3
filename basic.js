@@ -24,7 +24,5 @@ console.log(student);
 
 const arr=[1,2,3];
 const fruits=["apple","banana"];
-arr.push(4);
-fruits.push("mango");
-console.log(arr);
-console.log(fruits);
+push(arr,4);
+add(fruits,"mango");

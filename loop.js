@@ -20,12 +20,12 @@
 //         console.log(x,y)
 
 // }
-let arr = [10, 20, 30, 40, 50];
+// let arr = [10, 20, 30, 40, 50];
 
-for (let i = 0, j = arr.length - 1; i < j; i++, j--) {
-    let temp = arr[i];
-    arr[i] = arr[j];
-    arr[j] = temp;
-}
+// for (let i = 0, j = arr.length - 1; i < j; i++, j--) {
+//     let temp = arr[i];
+//     arr[i] = arr[j];
+//     arr[j] = temp;
+// }
 
-console.log(arr); 
+// console.log(arr); 
